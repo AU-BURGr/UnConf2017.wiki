@@ -6,7 +6,7 @@ Welcome to the UnConf2017 wiki!
 ### Thursday, March 29th   
 **4pm - 6pm**: set up session (optional)   
 The Edge, QLD State Library
-[Map(https://www.google.com.au/maps/place/The+Edge,+SLQ/@-27.4715896,153.0166015,17z/data=!3m1!4b1!4m5!3m4!1s0x6b915a06414db5e3:0xf9ecbae5c8e93de1!8m2!3d-27.4715896!4d153.0187902) 
+[Map](https://www.google.com.au/maps/place/The+Edge,+SLQ/@-27.4715896,153.0166015,17z/data=!3m1!4b1!4m5!3m4!1s0x6b915a06414db5e3:0xf9ecbae5c8e93de1!8m2!3d-27.4715896!4d153.0187902) 
    
 **6pm - 9pm**: Social dinner and drinks    
 Wandering Cooks   
